@@ -7,6 +7,8 @@ from griffe_typingdoc import TypingDocExtension
 
 from .mksource import CustomEncoder, parse_module
 
+import utils.transport
+import utils.session
 DOCSTRING_TYPE = "google"
 STORE_SOURCE = True
 
